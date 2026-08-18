@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ academy_name }} | Loading</title>
+<style>
+*{box-sizing:border-box}body{min-height:100vh;margin:0;background:#080a0f;color:#fff;display:grid;place-items:center;font-family:Cairo,Arial,sans-serif;overflow:hidden}.loader{width:min(430px,90vw);text-align:center}.logo{width:175px;max-width:55vw;object-fit:contain;filter:drop-shadow(0 0 24px rgba(255,215,0,.32));animation:pulse 2s ease-in-out infinite}.title{margin:18px 0 5px;color:#ffd700;font-size:2rem;font-weight:900}.sub{margin:0 0 28px;color:#94a3b8}.bar{height:9px;background:rgba(255,255,255,.08);border:1px solid rgba(255,215,0,.22);border-radius:999px;overflow:hidden}.fill{height:100%;width:0;background:linear-gradient(90deg,#ffb700,#ffd700,#fff4a3);box-shadow:0 0 15px rgba(255,215,0,.65);transition:width .08s linear}.percent{margin-top:10px;color:#ffd700;font-weight:800}@keyframes pulse{50%{transform:scale(1.035)}}
+</style>
+</head>
+<body>
+<main class="loader"><img class="logo" src="{{ url_for('static',filename='logo.png') }}" alt="{{ academy_name }}"><h1 class="title">{{ academy_name }}</h1><p class="sub">نظام إدارة الأكاديمية</p><div class="bar"><div id="fill" class="fill"></div></div><div id="percent" class="percent">0%</div></main>
+<script>let p=0;const fill=document.getElementById('fill'),percent=document.getElementById('percent');const target={{ next_url|tojson }};const timer=setInterval(()=>{p=Math.min(100,p+4);fill.style.width=p+'%';percent.textContent=p+'%';if(p>=100){clearInterval(timer);location.replace(target)}},28);</script>
+</body></html>
