@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.login-container {
+    display: flex;
+    background: #1e1e1e;
+    border: 2px solid #ffc107;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(255, 193, 7, 0.25);
+    width: 850px;
+    max-width: 95%;
+    max-height: 90vh;
+    overflow: hidden;
+    direction: ltr;
+}
+
+/* اللوجو على اليسار */
+.logo-section {
+    flex: 1;
+    background: linear-gradient(135deg, #2b2200, #121212);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    border-right: 2px solid #ffc107;
+}
+
+.logo-section img {
+    max-width: 140px;
+    height: auto;
+    filter: drop-shadow(0 0 12px rgba(255, 193, 7, 0.4));
+}
+
+/* خانات البيانات على اليمين */
+.form-section {
+    flex: 1;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    direction: rtl;
+}
+
+h2 {
+    color: #ffc107;
+    margin-bottom: 8px;
+    font-size: 2rem;
+    text-align: center;
+}
+
+p.subtitle {
+    color: #b5b5b5;
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    background: #282828;
+    border: 1px solid #444;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+    text-align: right;
+}
+
+.input-group input:focus {
+    border-color: #ffc107;
+    box-shadow: 0 0 8px rgba(255, 193, 7, 0.4);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #ffc107, #ffa000);
+    border: none;
+    border-radius: 8px;
+    color: #121212;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 5px;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #ffca28, #ffb300);
+    box-shadow: 0 0 12px rgba(255, 193, 7, 0.5);
+}
+
+#error-msg {
+    color: #ff5252;
+    text-align: center;
+    margin-top: 12px;
+    font-size: 0.9rem;
+    min-height: 20px;
+}

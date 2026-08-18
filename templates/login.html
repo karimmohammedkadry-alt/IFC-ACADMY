@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - IFC Academy</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+</head>
+<body>
+    <div class="login-container">
+        <!-- اللوجو على اليسار -->
+        <div class="logo-section">
+            <img src="{{ url_for('static', filename='logo.png') }}" alt="IFC Logo" onerror="this.src='https://via.placeholder.com/150/121212/ffc107?text=IFC'">
+        </div>
+        
+        <!-- خانات الإدخال فارغة على اليمين -->
+        <div class="form-section">
+            <h2>LOGIN</h2>
+            <p class="subtitle">Welcome back! Please login to your account</p>
+            <form id="loginForm">
+                <div class="input-group">
+                    <input type="text" id="username" name="username" placeholder="Username" required autocomplete="off" value="">
+                </div>
+                <div class="input-group">
+                    <input type="password" id="password" name="password" placeholder="Password" required autocomplete="off" value="">
+                </div>
+                <button type="submit">LOGIN NOW</button>
+                <div id="error-msg"></div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const csrfToken = "{{ csrf_token_value }}";
+    </script>
+    <!-- تم تعديل اسم ملف الـ JS هنا ليطابق طلبك login.js -->
+    <script src="{{ url_for('static', filename='login.js') }}"></script>
+</body>
+</html>

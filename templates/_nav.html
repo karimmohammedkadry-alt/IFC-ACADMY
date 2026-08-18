@@ -1,0 +1,24 @@
+<header class="main-header navbar">
+  <div class="logo-container nav-brand">
+    <img src="{{ url_for('static', filename='logo.png') }}" alt="IFC Logo" class="logo-img nav-logo">
+    <h2 class="logo">{{ academy_name }}</h2>
+  </div>
+  <nav class="nav-links">
+    <a href="/dashboard" class="{{ 'active' if request.path == '/dashboard' else '' }}">الرئيسية</a>
+    <a href="/players" class="{{ 'active' if request.path in ['/players','/add-player','/player-details'] else '' }}">اللاعبين</a>
+    <a href="/attendance" class="{{ 'active' if request.path == '/attendance' else '' }}">الحضور والغياب</a>
+    <a href="/payments" class="{{ 'active' if request.path == '/payments' else '' }}">المدفوعات</a>
+    <a href="/expenses" class="{{ 'active' if request.path == '/expenses' else '' }}">المصروفات</a>
+    <a href="/settings" class="{{ 'active' if request.path == '/settings' else '' }}">الإعدادات</a>
+  </nav>
+  <div class="nav-actions">
+    <div class="ifc-notification-wrap" id="notification-wrap">
+      <button class="ifc-notification-btn" id="notification-btn" type="button" aria-label="الإشعارات" aria-expanded="false">🔔<span class="ifc-notification-count" id="notification-count">0</span></button>
+      <div class="ifc-notification-panel" id="notification-panel">
+        <div class="ifc-notification-head"><strong>الإشعارات</strong><button class="ifc-close-notifications" id="notification-close" type="button">×</button></div>
+        <div class="ifc-notification-list" id="notification-list"><div class="ifc-empty">جاري التحميل...</div></div>
+      </div>
+    </div>
+    <a href="/logout" class="logout-btn">تسجيل الخروج</a>
+  </div>
+</header>

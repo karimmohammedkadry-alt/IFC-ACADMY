@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Orbitron:wght@700;900&display=swap');
+
+:root {
+    --bg-main: #0B0C0E;
+    --bg-card: #16191D;
+    --bg-input: #1F242B;
+    --gold-primary: #FF9900;
+    --gold-secondary: #FFD700;
+    --border-gold: rgba(255, 153, 0, 0.3);
+    --text-main: #FFFFFF;
+    --text-muted: #8E95A0;
+    --danger: #FF3B30;
+    --success: #00E676;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    direction: rtl;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--bg-card);
+    padding: 15px 30px;
+    border-bottom: 2px solid var(--gold-primary);
+    box-shadow: 0 4px 20px rgba(255, 153, 0, 0.15);
+}
+
+.nav-brand {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 20px;
+    font-weight: 900;
+    color: var(--gold-primary);
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-btn {
+    color: var(--text-main);
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    color: var(--gold-secondary);
+}
+
+.nav-btn.active {
+    background: linear-gradient(135deg, var(--gold-primary), var(--gold-secondary));
+    color: #000;
+}
+
+/* Cards & Layout */
+.container {
+    padding: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-gold);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.title-gold {
+    color: var(--gold-primary);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Form Styles */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.form-control {
+    background: var(--bg-input);
+    border: 1px solid var(--border-gold);
+    color: var(--text-main);
+    padding: 12px;
+    border-radius: 6px;
+    outline: none;
+}
+
+.form-control:focus {
+    border-color: var(--gold-secondary);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--gold-primary), var(--gold-secondary));
+    color: #000;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+:root {
+    --primary-gold: #ffd700;
+    --dark-bg: #0b0f19;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: #ffffff;
+    font-family: 'Cairo', sans-serif;
+}
+
+/* زر باللون الذهبي والهوية الفخمة */
+.btn-gold {
+    background: linear-gradient(135deg, #ffd700, #ffb700);
+    color: #000000;
+    font-weight: 700;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-gold:hover {
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+    transform: translateY(-2px);
+}

@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #f8fafc;
+}
+
+.navbar {
+    background-color: #141414;
+    border-bottom: 2px solid #ffd700;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 5px rgba(255, 215, 0, 0.5));
+}
+
+.navbar .logo {
+    font-weight: bold;
+    font-size: 20px;
+    color: #ffd700;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.2s, border-bottom 0.2s;
+    padding-bottom: 4px;
+}
+
+.nav-links a.active, .nav-links a:hover {
+    color: #ffd700;
+    border-bottom: 2px solid #ffd700;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.notification-wrapper {
+    position: relative;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #ffd700;
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: #ef4444;
+    color: white;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+
+.notif-dropdown {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 40px;
+    background: #1a1a1a;
+    border: 1px solid #ffd700;
+    box-shadow: 0 4px 12px rgba(255, 215, 0, 0.15);
+    padding: 15px;
+    border-radius: 8px;
+    width: 220px;
+    z-index: 100;
+    color: #fff;
+}
+
+.notif-dropdown.show {
+    display: block;
+}
+
+.logout-btn {
+    background-color: #ef4444;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.logout-btn:hover {
+    background-color: #dc2626;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.container h2 {
+    margin-bottom: 25px;
+    font-size: 24px;
+    color: #ffd700;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    background: #1a1a1a;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    border-right: 5px solid #ffd700;
+}
+
+.stat-card.active-card {
+    border-right-color: #22c55e;
+}
+
+.stat-card.inactive-card {
+    border-right-color: #ef4444;
+}
+
+.stat-card h3 {
+    font-size: 15px;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+.stat-number {
+    font-size: 32px;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #ffd700;
+    color: #000;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #e6c200;
+}
+.notif-dropdown{right:0;left:auto;top:46px;width:300px;padding:0;overflow:hidden;border-radius:12px}.notif-head{padding:12px 14px;border-bottom:1px solid #333;color:#ffd700;font-weight:800}.notification-item{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border-bottom:1px solid #262626}.notification-item strong{color:#fff;font-size:13px}.notification-item span{color:#9ca3af;font-size:12px;line-height:1.5}.notification-empty{padding:20px;text-align:center;color:#888;font-size:13px}.badge{min-width:17px;height:17px;display:none;align-items:center;justify-content:center}@media(max-width:900px){.navbar{flex-wrap:wrap;padding:12px 16px}.nav-links{order:3;width:100%;justify-content:center;flex-wrap:wrap;gap:12px}.nav-actions{margin-inline-start:auto}}@media(max-width:600px){.stats-grid{grid-template-columns:1fr}.container{margin:25px auto}.notif-dropdown{position:fixed;top:72px;right:10px;left:10px;width:auto}}

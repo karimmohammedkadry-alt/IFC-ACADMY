@@ -1,0 +1,2 @@
+document.addEventListener('DOMContentLoaded',()=>{loadStats();});
+async function loadStats(){try{const r=await fetch('/api/dashboard/stats');const d=await r.json();if(!r.ok||!d.ok)throw new Error();document.getElementById('total-players').textContent=d.total;document.getElementById('active-players').textContent=d.active;document.getElementById('inactive-players').textContent=d.inactive;}catch(e){console.error(e);}}
